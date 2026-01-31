@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Irfan Ahmed | Personal Website</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    padding:25px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(12px);
+}
+
+header h1{
+    font-size:26px;
+    color:#00f5ff;
+}
+
+nav a{
+    margin-left:20px;
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#00f5ff;
+}
+
+/* HERO */
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:0 10%;
+}
+
+.hero h2{
+    font-size:48px;
+}
+
+.hero span{
+    color:#00f5ff;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+    opacity:.9;
+}
+
+/* SECTIONS */
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    font-size:32px;
+    margin-bottom:30px;
+    text-align:center;
+    color:#00f5ff;
+}
+
+/* ABOUT */
+.about{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    line-height:1.7;
+}
+
+/* SKILLS */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Irfan Ahmed</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Hello, I’m <span>Irfan</span> 👋</h2>
+        <p>
+            A 13-year-old student from Bangladesh who loves technology,
+            coding, and building digital products.Currently reading at St Joseph International School.
+        </p>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            My name is Irfan Ahmed. I am passionate about web development,
+            digital marketing, AI, and entrepreneurship. I enjoy learning
+            new skills and building projects that can help people and
+            create value.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills & Interests</h2>
+    <div class="skills">
+        <div class="skill">HTML & Python(Learning)</div>
+     
+        <div class="skill">AI Agency</div>
+        <div class="skill">Digital Marketing</div>
+       
+        <div class="skill">Entrepreneurship</div>
+    </div>
+</section>
+
+<section id="goals">
+    <h2 class="section-title">My Goals</h2>
+    <div class="about">
+        <p>
+            My goal is to become a selfmade millioniare.
+            Get permited in Havard University
+            I want to build a million dollar business and
+            meaningful digital products.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact">
+
+        <p>Instagram: @itsirfan7613</p>
+        <p>Location: Bangladesh 🇧🇩</p>
+        <p>Phone Number: 01716009899</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Irfan Ahmed. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
